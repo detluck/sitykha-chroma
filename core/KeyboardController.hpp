@@ -9,4 +9,9 @@ public:
 
   Q_INVOKABLE void setKeyboardColor(int r, int g, int b);
   Q_INVOKABLE void setKeyboardBrightness(int brightness);
+
+  Q_INVOKABLE int getKeyboardColorR();
+  Q_INVOKABLE int getKeyboardColorG();
+  Q_INVOKABLE int getKeyboardColorB();
+  Q_INVOKABLE int getKeyboardBrightness();
 };

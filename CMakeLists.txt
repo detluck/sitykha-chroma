@@ -27,6 +27,7 @@ qt_add_qml_module(Sitykha-Chroma
     VERSION 1.0
     QML_FILES
         ui/Main.qml
+        ui/ColorPicker.qml
 )
 
 target_link_libraries(Sitykha-Chroma PRIVATE
